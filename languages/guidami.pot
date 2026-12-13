@@ -1,0 +1,794 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Guidami Accessibility 1.0.4\n"
+"Report-Msgid-Bugs-To: https://guidami.io/contact\n"
+"POT-Creation-Date: 2026-11-10 08:26+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: guidami\n"
+
+#: admin/js/admin.js:28
+msgid "This code has expired. Send a new code below."
+msgstr ""
+
+#: admin/js/admin.js:36
+#, php-format
+msgid "The code expires in %s."
+msgstr ""
+
+#: admin/views/screen-code.php:16
+msgid "Almost there"
+msgstr ""
+
+#: admin/views/screen-code.php:17
+msgid "Check your inbox"
+msgstr ""
+
+#: admin/views/screen-code.php:22
+#, php-format
+msgid "We sent a 6-digit code to %s. Enter it below to put the widget live on your site."
+msgstr ""
+
+#: admin/views/screen-code.php:29
+msgid "Use a different e-mail"
+msgstr ""
+
+#: admin/views/screen-code.php:41
+msgid "Setting up Guidami for your site…"
+msgstr ""
+
+#: admin/views/screen-code.php:42
+msgid "This can take up to a minute. Please keep this page open."
+msgstr ""
+
+#: admin/views/screen-code.php:46
+msgid "Checking your code"
+msgstr ""
+
+#: admin/views/screen-code.php:47
+msgid "Preparing your Guidami account"
+msgstr ""
+
+#: admin/views/screen-code.php:48
+msgid "Adding your site"
+msgstr ""
+
+#: admin/views/screen-code.php:49
+msgid "Turning on the widget"
+msgstr ""
+
+#: admin/views/screen-code.php:54
+msgid "6-digit code"
+msgstr ""
+
+#: admin/views/screen-code.php:59
+msgid "The code is valid for 10 minutes."
+msgstr ""
+
+#: admin/views/screen-code.php:64
+msgid "Confirm and go live"
+msgstr ""
+
+#: admin/views/screen-code.php:68
+msgid "Confirming your e-mail keeps your site safe: nothing is turned on until the code is entered."
+msgstr ""
+
+#: admin/views/screen-code.php:71
+msgid "Did not get the e-mail?"
+msgstr ""
+
+#: admin/views/screen-code.php:71
+msgid "It can take a minute. Check your spam or promotions folder."
+msgstr ""
+
+#: admin/views/screen-code.php:75
+msgid "Send a new code"
+msgstr ""
+
+#: admin/views/screen-connected.php:18
+msgid "Guidami is live on your site"
+msgstr ""
+
+#: admin/views/screen-connected.php:19
+msgid "Visitors now see the accessibility button in the corner of every page."
+msgstr ""
+
+#: admin/views/screen-connected.php:23
+msgid "Almost there: your cache shows an old page"
+msgstr ""
+
+#: admin/views/screen-connected.php:24
+msgid "The widget is installed, but your page cache still serves the version without it. Purge your cache or wait for it to expire, then test again."
+msgstr ""
+
+#: admin/views/screen-connected.php:28
+msgid "The widget does not appear on your home page"
+msgstr ""
+
+#: admin/views/screen-connected.php:29
+msgid "Your theme may not call wp_head(), or an optimization plugin removed the script. Check your optimization settings, then test again."
+msgstr ""
+
+#: admin/views/screen-connected.php:33
+msgid "Guidami appears more than once on your page"
+msgstr ""
+
+#: admin/views/screen-connected.php:34
+msgid "The plugin adds the widget for you. Remove any Guidami script you added by hand, in your theme or a header plugin."
+msgstr ""
+
+#: admin/views/screen-connected.php:38 admin/views/screen-connected.php:49
+msgid "Guidami is installed"
+msgstr ""
+
+#: admin/views/screen-connected.php:39
+msgid "Your server could not load your home page to check it (loopback requests are blocked). Open your site in a browser: the accessibility button should be in the corner."
+msgstr ""
+
+#: admin/views/screen-connected.php:44
+msgid "The widget loads from the Guidami code added to your theme by hand."
+msgstr ""
+
+#: admin/views/screen-connected.php:45
+msgid "The Guidami code added to your theme is no longer on the page. Let the plugin add the widget instead."
+msgstr ""
+
+#: admin/views/screen-connected.php:50
+msgid "Run a test to check that the widget appears on your site."
+msgstr ""
+
+#: admin/views/screen-connected.php:59
+msgid "WordPress.com caches pages at the edge and plugins cannot purge it. Save any page or wait a few minutes, then test again."
+msgstr ""
+
+#: admin/views/screen-connected.php:63
+msgid "View your site"
+msgstr ""
+
+#: admin/views/screen-connected.php:63 admin/views/screen-connected.php:114 admin/views/screen-email.php:128 admin/views/partials/header.php:18
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: admin/views/screen-connected.php:67
+msgid "Purge cache and test again"
+msgstr ""
+
+#: admin/views/screen-connected.php:74
+#, php-format
+msgid "Last checked %s ago."
+msgstr ""
+
+#: admin/views/screen-connected.php:83 admin/views/screen-connected.php:87
+msgid "Let the plugin add the widget"
+msgstr ""
+
+#: admin/views/screen-connected.php:84
+msgid "The widget now loads from code added to your theme by hand, so the plugin does not add it again. To let the plugin manage it, press the button, then remove that code from your theme."
+msgstr ""
+
+#: admin/views/screen-connected.php:94
+msgid "Next steps"
+msgstr ""
+
+#: admin/views/screen-connected.php:98
+msgid "Set your dashboard password"
+msgstr ""
+
+#: admin/views/screen-connected.php:103
+#, php-format
+msgid "We sent an e-mail to %s. Use the link in it to set a password for your Guidami dashboard."
+msgstr ""
+
+#: admin/views/screen-connected.php:111
+msgid "Customize the widget"
+msgstr ""
+
+#: admin/views/screen-connected.php:112
+msgid "Choose colors, position, languages and features to match your site."
+msgstr ""
+
+#: admin/views/screen-connected.php:114
+msgid "Manage in Guidami"
+msgstr ""
+
+#: admin/views/screen-connected.php:118
+msgid "Scan your site"
+msgstr ""
+
+#: admin/views/screen-connected.php:119
+msgid "See accessibility issues on your pages and fix common ones with AI from your dashboard."
+msgstr ""
+
+#: admin/views/screen-connected.php:126
+msgid "Connection"
+msgstr ""
+
+#: admin/views/screen-connected.php:129
+msgid "Account"
+msgstr ""
+
+#: admin/views/screen-connected.php:133 admin/views/screen-email.php:95
+msgid "Site"
+msgstr ""
+
+#: admin/views/screen-connected.php:137
+msgid "Connected on"
+msgstr ""
+
+#: admin/views/screen-connected.php:140
+msgid "Site ID"
+msgstr ""
+
+#: admin/views/screen-connected.php:147
+msgid "Advanced: embed code"
+msgstr ""
+
+#: admin/views/screen-connected.php:148
+msgid "The plugin adds this code to every page for you. Do not add it to your theme as well, or the widget loads twice. Use it only for pages outside WordPress on the same site."
+msgstr ""
+
+#: admin/views/screen-connected.php:150
+msgid "To turn the widget on or off, or change its settings, use your Guidami dashboard."
+msgstr ""
+
+#: admin/views/screen-connected.php:155
+msgid "Disconnect Guidami"
+msgstr ""
+
+#: admin/views/screen-connected.php:157
+msgid "The plugin stops showing this connection. The code added to your theme by hand keeps loading the widget until you remove it."
+msgstr ""
+
+#: admin/views/screen-connected.php:159
+msgid "The widget will be removed from this site. Your site and its settings stay in your Guidami account, so you can reconnect at any time."
+msgstr ""
+
+#: admin/views/screen-connected.php:163
+msgid "Disconnect"
+msgstr ""
+
+#: admin/views/screen-email.php:15
+msgid "Accessibility Widget"
+msgstr ""
+
+#: admin/views/screen-email.php:16
+msgid "Embeddable widget with visual adjustments, contrast modes, color blindness filters, and reading aids. Installed with a single script tag."
+msgstr ""
+
+#: admin/views/screen-email.php:20
+msgid "WCAG Scanning"
+msgstr ""
+
+#: admin/views/screen-email.php:21
+msgid "Google Lighthouse-powered automated scanning detects accessibility violations across your entire website."
+msgstr ""
+
+#: admin/views/screen-email.php:25
+msgid "AI-Powered Fixes"
+msgstr ""
+
+#: admin/views/screen-email.php:26
+msgid "Generate and apply fixes for common violations such as missing alt text, ARIA labels, and contrast issues. Issues that need manual work are listed in your scan results, and our accessibility experts can guide your team through them."
+msgstr ""
+
+#: admin/views/screen-email.php:30
+msgid "Analytics Dashboard"
+msgstr ""
+
+#: admin/views/screen-email.php:31
+msgid "Track fix success rates, audit history, violation breakdowns, and accessibility scores in real time."
+msgstr ""
+
+#: admin/views/screen-email.php:35
+msgid "Multi-Site Management"
+msgstr ""
+
+#: admin/views/screen-email.php:36
+msgid "Manage accessibility across all your websites from a single dashboard with per-site configurations."
+msgstr ""
+
+#: admin/views/screen-email.php:40
+msgid "Audit Reports"
+msgstr ""
+
+#: admin/views/screen-email.php:41
+msgid "Generate WCAG 2.2 audit reports with violation details and remediation tracking, to support your ADA and EAA documentation."
+msgstr ""
+
+#: admin/views/screen-email.php:51
+msgid "Guidami is already on your site"
+msgstr ""
+
+#: admin/views/screen-email.php:57
+#, php-format
+msgid "We found a Guidami code added by hand (Site ID: %s). Connect with the e-mail of that Guidami account below. After connecting, remove the code you added by hand: the plugin adds it for you."
+msgstr ""
+
+#: admin/views/screen-email.php:63
+#, php-format
+msgid "We found a Guidami code added by hand (Site ID: %s). It is filled in below: connect with it to see its status here."
+msgstr ""
+
+#: admin/views/screen-email.php:71
+msgid "Scan again"
+msgstr ""
+
+#: admin/views/screen-email.php:77
+msgid "AI-Powered Web Accessibility Platform"
+msgstr ""
+
+#: admin/views/screen-email.php:78
+msgid "Make your website <highlight>accessible</highlight> to everyone"
+msgstr ""
+
+#: admin/views/screen-email.php:79
+msgid "Guidami brings together an accessibility widget for your visitors, automated WCAG scanning, AI-powered fixes, and expert audits, so your team can find barriers, fix them faster, and track progress towards WCAG 2.2."
+msgstr ""
+
+#: admin/views/screen-email.php:88
+msgid "E-mail address"
+msgstr ""
+
+#: admin/views/screen-email.php:90
+msgid "name@company.com"
+msgstr ""
+
+#: admin/views/screen-email.php:91
+msgid "We will send a 6-digit code to confirm it. No password or credit card needed."
+msgstr ""
+
+#: admin/views/screen-email.php:97
+msgid "The widget will run on this address, with or without www."
+msgstr ""
+
+#: admin/views/screen-email.php:100
+msgid "Sending code…"
+msgstr ""
+
+#: admin/views/screen-email.php:101
+msgid "Send code"
+msgstr ""
+
+#: admin/views/screen-email.php:105
+msgid "Already have a Guidami account? Use the same e-mail and this site will be added to your account."
+msgstr ""
+
+#: admin/views/screen-email.php:111
+#, php-format
+msgid "When you continue, your e-mail address, name, site title and site address are sent to Guidami. See the <a href=\"%1$s\" target=\"_blank\" rel=\"noopener\">Terms</a> and <a href=\"%2$s\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>."
+msgstr ""
+
+#: admin/views/screen-email.php:120
+msgid "Already copied the code from your Guidami dashboard?"
+msgstr ""
+
+#: admin/views/screen-email.php:121
+msgid "Paste it here and the plugin adds the widget to every page. No e-mail code is needed."
+msgstr ""
+
+#: admin/views/screen-email.php:124
+msgid "Connect with your embed code"
+msgstr ""
+
+#: admin/views/screen-email.php:127
+msgid "Open this site in your Guidami dashboard."
+msgstr ""
+
+#: admin/views/screen-email.php:128
+msgid "Open dashboard"
+msgstr ""
+
+#: admin/views/screen-email.php:130
+msgid "Copy its embed code."
+msgstr ""
+
+#: admin/views/screen-email.php:131
+msgid "Paste it below. The plugin adds the widget to every page."
+msgstr ""
+
+#: admin/views/screen-email.php:137
+msgid "Embed code"
+msgstr ""
+
+#: admin/views/screen-email.php:139
+msgid "Paste the embed code here"
+msgstr ""
+
+#: admin/views/screen-email.php:144
+msgid "It starts with <code>&lt;script</code> and contains <code>data-asset-id</code> and <code>data-api-key</code>."
+msgstr ""
+
+#: admin/views/screen-email.php:146
+msgid "Connect with this code"
+msgstr ""
+
+#: admin/views/screen-email.php:155
+#, php-format
+msgid "No Guidami account yet? <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Create a free account</a>, add this site and copy its embed code."
+msgstr ""
+
+#: admin/views/screen-email.php:171
+msgid "Features"
+msgstr ""
+
+#: admin/views/screen-email.php:172
+msgid "What Guidami does"
+msgstr ""
+
+#: admin/views/screen-email.php:173
+msgid "Automated scanning, fixes for common issues, ongoing monitoring, and expert audits for what automation cannot cover."
+msgstr ""
+
+#: admin/views/partials/footer.php:14
+#, php-format
+msgid "Guidami for WordPress %s"
+msgstr ""
+
+#: admin/views/partials/footer.php:17
+msgid "Privacy Policy"
+msgstr ""
+
+#: admin/views/partials/footer.php:18
+msgid "Terms"
+msgstr ""
+
+#: admin/views/partials/header.php:14
+msgid "Guidami Accessibility"
+msgstr ""
+
+#: admin/views/partials/header.php:15
+msgid "Guidami links"
+msgstr ""
+
+#: admin/views/partials/header.php:18
+msgid "Guidami dashboard"
+msgstr ""
+
+#: admin/views/partials/header.php:22
+msgid "Help"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:47
+msgid "Texts"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:48
+msgid "Colors"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:49
+msgid "Tools"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:50
+msgid "Contents"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:53
+msgid "Text Size"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:54
+msgid "Letter Spacing"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:55
+msgid "Line Height"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:56
+msgid "Align"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:57
+msgid "Check Alt Text"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:58
+msgid "Dyslexia Font"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:59
+msgid "Magnifier"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:60
+msgid "Reading Mask"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:61
+msgid "Reading Guide"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:62
+msgid "Contrast"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:63
+msgid "Dark Mode"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:64
+msgid "Saturation"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:65
+msgid "Color Blindness"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:66
+msgid "Blue Light Filter"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:67
+msgid "Smart Contrast"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:68
+msgid "Highlight Headings"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:69
+msgid "Highlight Links"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:70
+msgid "Show Descriptions"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:71
+msgid "Stop Animations"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:72
+msgid "Hide Images"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:73
+msgid "Mute Sounds"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:74
+msgid "Show Tooltips"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:75
+msgid "Transcripts"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:76
+msgid "Slide Control"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:77
+msgid "Nav Help"
+msgstr ""
+
+#: admin/views/partials/hero-demo-data.php:78
+msgid "Cursor Size"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:23
+msgid "Reset All Settings"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:27
+msgid "A pair of tan running shoes on a light beige background, angled view."
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:28
+msgid "A white low-top sneaker with a flat sole, shown from the side."
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:29
+msgid "A pink and grey sneaker with a chunky sole, three-quarter view."
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:30
+msgid "A purple and lavender sneaker with a mesh upper, front-facing view."
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:31
+msgid "A green and white sneaker with visible stitching, side profile."
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:32
+msgid "A tan and cream slip-on shoe with a rounded toe, top-down view."
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:37
+msgid "High Saturation"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:37
+msgid "Low Saturation"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:37
+msgid "Monochrome"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:38 admin/views/partials/hero-demo.php:59
+msgid "Hard-to-read text"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:39
+msgid "Easy-to-read text"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:40 admin/views/partials/hero-demo.php:140
+msgid "Pause animation"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:41
+msgid "Play animation"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:43
+msgid "Animated demo of the Guidami accessibility menu on a sample website"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:78
+msgid "Accessibility Menu"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:112
+msgid "Powered by"
+msgstr ""
+
+#: admin/views/partials/hero-demo.php:129
+#, php-format
+msgid "The animation shows the Guidami accessibility menu in use on a sample website: %1$s enlarges the page text up to 150%%, %2$s switches the colours between high saturation, low saturation and monochrome, and %3$s shows the alt text over the product photos. After each step, %4$s returns the page to its original state."
+msgstr ""
+
+#: admin/views/partials/stepper.php:12
+msgid "Your e-mail"
+msgstr ""
+
+#: admin/views/partials/stepper.php:13
+msgid "Confirm the code"
+msgstr ""
+
+#: admin/views/partials/stepper.php:14
+msgid "Live on your site"
+msgstr ""
+
+#: admin/views/partials/stepper.php:17
+msgid "Setup progress"
+msgstr ""
+
+#: admin/views/partials/stepper.php:26
+msgid "Completed:"
+msgstr ""
+
+#: includes/class-guidami-admin.php:44 includes/class-guidami-admin.php:45
+msgid "Guidami"
+msgstr ""
+
+#: includes/class-guidami-admin.php:73
+msgid "Settings"
+msgstr ""
+
+#: includes/class-guidami-admin.php:122
+msgid "Your site address changed since Guidami was connected. The widget may not load on the new address."
+msgstr ""
+
+#: includes/class-guidami-admin.php:124
+msgid "Reconnect Guidami"
+msgstr ""
+
+#: includes/class-guidami-admin.php:179 includes/class-guidami-api-client.php:212
+msgid "Please enter a valid e-mail address."
+msgstr ""
+
+#: includes/class-guidami-admin.php:192 includes/class-guidami-admin.php:204
+msgid "The request has expired. Please start again."
+msgstr ""
+
+#: includes/class-guidami-admin.php:209
+msgid "Please enter the 6-digit code from the e-mail."
+msgstr ""
+
+#: includes/class-guidami-admin.php:225
+msgid "Unexpected response from Guidami. Please try again."
+msgstr ""
+
+#: includes/class-guidami-admin.php:233
+msgid "Your e-mail is confirmed and Guidami is connected."
+msgstr ""
+
+#: includes/class-guidami-admin.php:251
+msgid "We could not read a Guidami code. Copy the whole code from your Guidami dashboard (it starts with <script) and paste it again."
+msgstr ""
+
+#: includes/class-guidami-admin.php:267
+msgid "Guidami is connected with your embed code."
+msgstr ""
+
+#: includes/class-guidami-admin.php:298
+msgid "Guidami was disconnected from the plugin. The code added to your theme by hand still loads the widget."
+msgstr ""
+
+#: includes/class-guidami-admin.php:302
+msgid "Guidami was disconnected and the widget removed from your site."
+msgstr ""
+
+#: includes/class-guidami-admin.php:315
+msgid "The plugin now adds the widget. Remove the Guidami code you added to your theme by hand."
+msgstr ""
+
+#: includes/class-guidami-admin.php:373
+msgid "We sent you a new code. The previous one no longer works."
+msgstr ""
+
+#: includes/class-guidami-admin.php:385
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:128
+msgid "Could not reach Guidami. Please try again in a moment."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:166
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:195
+msgid "Guidami could not reach this site to confirm the request. Make sure the site is publicly reachable and the REST API is enabled."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:197
+msgid "The code is not correct."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:199
+msgid "The code has expired. Please request a new one."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:203
+msgid "Too many attempts. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:205
+msgid "This e-mail already belongs to a Guidami account, but this site cannot be added from here. Sign in to your Guidami dashboard, add this site there and paste its embed code below."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:208
+#, php-format
+msgid "This site is connected to another Guidami account. For help, contact %s."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:210
+msgid "Your Guidami plan has reached its site limit. Upgrade your plan in the Guidami dashboard to add this site."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:214
+msgid "This site address cannot be used with Guidami. It must be a public address (not localhost or an IP) on the standard port."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:217
+#, php-format
+msgid "WordPress installed in a sub-directory cannot be connected automatically yet. For help, contact %s."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:220
+msgid "This version of the Guidami plugin is no longer supported. Please update it on the Plugins screen and try again."
+msgstr ""
+
+#: includes/class-guidami-api-client.php:227
+msgid "Guidami is temporarily unavailable. Please try again in a few minutes."
+msgstr ""
+
+#: includes/class-guidami-self-test.php:96
+#, php-format
+msgid "Home page returned HTTP %d."
+msgstr ""
+
+#: guidami.php
+msgid "Accessibility widget for your visitors: text size, contrast, dyslexia font, reading guide and more. WCAG scanning and AI-powered fixes in your Guidami dashboard."
+msgstr ""
+
+#: guidami.php
+msgid "Berkut Teknoloji"
+msgstr ""
