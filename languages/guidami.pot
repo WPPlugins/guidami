@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Guidami Accessibility 1.0.4\n"
+"Project-Id-Version: Guidami Accessibility 1.0.5\n"
 "Report-Msgid-Bugs-To: https://guidami.io/contact\n"
 "POT-Creation-Date: 2026-11-10 08:26+0000\n"
 "MIME-Version: 1.0\n"
@@ -785,8 +785,14 @@ msgstr ""
 msgid "Home page returned HTTP %d."
 msgstr ""
 
+#. Plugin Name of the plugin
 #: guidami.php
-msgid "Accessibility widget for your visitors: text size, contrast, dyslexia font, reading guide and more. WCAG scanning and AI-powered fixes in your Guidami dashboard."
+msgid "Guidami – Accessibility Widget & Toolbar for WCAG"
+msgstr ""
+
+#. Description of the plugin
+#: guidami.php
+msgid "Accessibility widget and toolbar for your visitors: text size, contrast, dyslexia font, reading guide, color filters. WCAG scanning and AI-powered fixes in your Guidami dashboard."
 msgstr ""
 
 #: guidami.php

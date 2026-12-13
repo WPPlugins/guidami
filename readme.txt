@@ -1,18 +1,18 @@
-=== Guidami Accessibility ===
+=== Guidami – Accessibility Widget & Toolbar for WCAG ===
 Contributors: guidami
-Tags: accessibility, accessibility widget, wcag, ada, a11y
+Tags: accessibility, accessibility widget, accessibility toolbar, wcag, ada
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free accessibility widget for WordPress: text size, contrast, dyslexia font, reading guide, color blindness filters. WCAG scanning and AI fixes.
+Free accessibility widget and toolbar for WordPress: text size, contrast, dyslexia font, reading guide, color filters. WCAG scans and AI fixes.
 
 == Description ==
 
-**Guidami** adds an accessibility widget to your WordPress site, so every visitor can adjust your pages to how they read and see. Text size, contrast, dyslexia-friendly fonts, reading guides, color blindness filters and stopping animations are one click away, on every page, without changing your theme.
+**Guidami** adds an accessibility widget and toolbar to your WordPress site, so every visitor can adjust your pages to how they read and see. Text size, contrast, dyslexia-friendly fonts, reading guides, color blindness filters and stopping animations are one click away, on every page, without changing your theme.
 
 The widget is free and goes live in about a minute. When you want to go further, the Guidami dashboard scans your site against WCAG 2.2, suggests AI-powered fixes and tracks your progress.
 
@@ -88,6 +88,10 @@ Yes. The Guidami Free plan includes the widget on one website for up to 1,000 pa
 
 No tool can guarantee that on its own. Guidami helps visitors adjust your pages and helps you find and fix accessibility issues, and its reports support your WCAG 2.2, ADA and EAA documentation. Conformance also depends on your content, theme and design.
 
+= Does Guidami help with the European Accessibility Act (EAA)? =
+
+The European Accessibility Act has applied to many products and services sold in the EU since 28 June 2025. Its technical standard, EN 301 549, builds on WCAG. Guidami helps you find and fix WCAG issues, track your progress and keep audit reports for your documentation. Meeting the EAA also depends on your content, design and processes, so Guidami supports that work rather than guaranteeing it.
+
 = Will the widget slow down my site? =
 
 The widget is a single script loaded asynchronously, so your page content does not wait for it. The plugin also tells common optimization plugins not to delay or combine it.
@@ -121,6 +125,10 @@ The widget disappears from your site and the plugin purges common page caches. D
 5. Already have a Guidami account? Paste the embed code from your dashboard instead.
 
 == Changelog ==
+
+= 1.0.5 =
+* New plugin name and description that say what the plugin does: an accessibility widget and toolbar.
+* New FAQ about the European Accessibility Act (EAA).
 
 = 1.0.4 =
 * Clearer plugin description and more answers in the FAQ.

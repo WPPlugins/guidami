@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Guidami Accessibility
+ * Plugin Name:       Guidami – Accessibility Widget & Toolbar for WCAG
  * Plugin URI:        https://guidami.io
- * Description:       Accessibility widget for your visitors: text size, contrast, dyslexia font, reading guide and more. WCAG scanning and AI-powered fixes in your Guidami dashboard.
- * Version:           1.0.4
+ * Description:       Accessibility widget and toolbar for your visitors: text size, contrast, dyslexia font, reading guide, color filters. WCAG scanning and AI-powered fixes in your Guidami dashboard.
+ * Version:           1.0.5
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Berkut Teknoloji
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'GUIDAMI_VERSION', '1.0.4' );
+define( 'GUIDAMI_VERSION', '1.0.5' );
 define( 'GUIDAMI_PLUGIN_FILE', __FILE__ );
 define( 'GUIDAMI_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'GUIDAMI_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
